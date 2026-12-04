@@ -16,4 +16,9 @@
     <image:image><image:loc>https://cheekypanda.pages.dev/images/pyramid-scheme-concept-shoot.webp</image:loc></image:image>
     <image:image><image:loc>https://cheekypanda.pages.dev/images/braid-runner-editorial-studio.webp</image:loc></image:image>
   </url>
+  <url>
+    <loc>https://cheekypanda.pages.dev/register</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
